@@ -1,10 +1,14 @@
 Welcome to the ceng-407-408-2021-2022-Smart-Traffic-System wiki!
 
 You can read all the documentation and follow the inital plans of our project.
+***
+
 
 This Wiki page includes:
-Literature Search
-Work Plan
+* Literature Review
+* Work Plan
+***
+
 Team Members:
 
 Oğuzcan Baldemir
