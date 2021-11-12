@@ -60,6 +60,9 @@ An interesting study which selects the best charging station for electric vehicl
 **4.** **Proposed System and Challenges**
 ***
 
+To make a smart traffic system, we are building a new system using artificial intelligence and CCTV(Camera-Real time video) image processing together. Cameras mounted on every place that have traffic lights record thousands of hours of video daily, which contain very useful information and can be used to reduce the overcrowding on the streets. With the help of the video footage data, data set of traffic videos and machine learning algorithms, it is possible to manage traffic light duration. Pattern recognition can be used to identify the vehicle type, count number of vehicles, and categorize lightweight and heavy vehicles. This would improve the system to control the traffic lights to decrease the traffic. The machine learning algorithm can perform better as the training data sets contain enough data to predict. These data sets are growing every day which can help our system to give suggestions about improving roads like “Build a bridge here” etc. Sometimes during the overcrowding situations, managing traffic light duration is not enough. So we are building a suggestion AI for improving roads . Applying machines to do this job can be very effective and reliable. The proposed system will be a synchronised intelligent traffic light which will improve overcrowding. The proposed model will be composed of two components: a monitoring system and a control system. Both components are able to integrate together and use data of the same directional backward signals simultaneously to make intelligent decisions efficiently. Figure shows the proposed model architecture.
+
+
 ![Fig. 2 Proposed Model](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/wiki-images/wiki-image1.jpg)
 
 
