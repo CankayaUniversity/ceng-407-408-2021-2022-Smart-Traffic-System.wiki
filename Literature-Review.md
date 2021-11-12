@@ -10,7 +10,7 @@ These days, people waste nearly 40 hours each year in a jam which could be used 
 	
 
 
-* **1.Introduction**
+**1.** **Introduction**
 ***
 
 The goal of traffic and transportation research is to optimize the transportation flow of people and goods. As the population grows, the traveller amount increases while resources are not sufficient for this. Therefore, intelligent control of traffic became a really serious issue. Traffic in the urban areas is generally based on fixed cycle traffic signal lights, which is not properly configured in many cases and causes unnecessary extra waiting times for the vehicles [1]. The traditional traffic signal monitoring techniques include fix-interval monitoring, daytime monitoring, vehicle actuated and semi-actuated monitoring, green wave monitoring, area dynamic monitoring and area static monitoring. However, there is no system which we can call a capable and effective system or can be adopted in the real world effectively. In order to find an answer to this problem, a lot of researchers' groups have performed a lot of studies and researches. The application of image processing methods in automated traffic systems has been reviewed to optimize methodologies for traffic controls in recent years. We also have the problem that some green lights occur for a very short amount of time and if there is a traffic jam, the same car might wait in the same red light for a long time. To prevent this problem, we can use computer vision technology to detect the cars that are stuck under the same light more than once, and reduce the time of that red light when the second time it occurs. By doing this, we give the chance to those cars which are stuck under the same light more than once. Thus, detecting vehicles in surveillance data is one of the most common and approved problems in computer vision. Here we have made an attempt to detect the actual vehicle and count of the vehicles and detect the speed of them. These observations are not limited to a single traffic signal. We introduce a new concept of 
@@ -18,7 +18,7 @@ synchronous data sharing with the same directional backwards-forward traffic sig
 This paper aims to propose an intelligent synchronised traffic signal monitoring system to improve traffic monitoring and enhance the way we are dealing with some other problems and situations related to transportation. It will be in the intelligent traffic system. Thus, an intelligent traffic monitoring system will be formed of two segments (or subsystems): a control system and a monitoring system will be able to integrate together to help the traffic system to take smart decisions efficiently. This research will be examining the additional component (monitoring system) by using synchronous data sharing between its control system. This system will be capable of identifying different types of vehicles, their speed, and determining the crowded traffic jam case, normal traffic jam case and empty traffic jam case. The input of this system will be a sequence of images of vehicles of the crossing to be monitored. Technically, the proposed method has two stages: the training stage and the recognition stage which uses one video camera to every crossing of the area. These cameras are fixed in a suitable position and use multi-connect architecture based multi-line reference techniques [2] to detect the level of the crowd in the lane.
 
     
-*** 2. Computer Vision and Machine Learning**
+**2.**  **Computer Vision and Machine Learning**
 ***
 
 
@@ -34,7 +34,7 @@ Over the past several decades, an enormous amount of standard transformations ha
 
 Machine learning is a part of artificial intelligence which is able to develop machines that can learn from their surroundings from people and from mistakes. Recommendation systems, Autopilot system for planes, translating one language to another using computers and maps are all examples of the systems which are developed by machine learning. 
 
-* **3. Previous Works Of Smart Traffic Systems**
+**3.** **Previous Works Of Smart Traffic Systems**
 ***
 
 The problem of traffic management has been an active research for countless years. Many attempts to propose an intelligent traffic control system have been found in the past.
@@ -55,13 +55,13 @@ There are several research articles on the use of cameras to count the number of
 
 An interesting study which selects the best charging station for electric vehicles according to traffic conditions in order to minimize travel time is presented in [36]. A parallel algorithm for synchronizing intersections in large and dense areas which suggests improving Bus Rapid Transit based on average speed is proposed in [37] A similar study based on a hybrid heuristic approach is presented in [38]. Finally, in [39], the authors suggest the use of vehicle speed at the intersection as an optimization parameter for traffic light control.
 
-* ** 4. Proposed System and Challenges**
+**4.** **Proposed System and Challenges**
 ***
 
-* **5. Conclusion**
+**5.** **Conclusion**
 ***
 
-* **6. References**
+**6.** **References**
 ***
 
 
