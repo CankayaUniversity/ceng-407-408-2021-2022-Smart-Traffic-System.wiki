@@ -30,7 +30,7 @@ Maximum machines in the world are still blind. [3] Today there is no need to dri
 
 Over the past several decades, an enormous amount of standard transformations have been encountered in the field of computing. Earlier, everything was built on logic and mathematical problems. This logic cannot be used to solve real-world intricacies.An improved system is to be designed which will learn by itself and take decisions at the real-time. Machine learning can be categorized into sections based on the learning methods used. These methods are, Supervised machine learning algorithms , Unsupervised machine learning algorithms , Semi - supervised machine learning algorithms, Reinforcement machine learning algorithms.To briefly mention these methods, Supervised machine learning algorithms can apply what has been learned in the past to new data using labeled examples to predict future events. Starting from the analysis of a known training dataset, the learning algorithm produces an inferred function to make predictions about the output values. In contrast, unsupervised machine learning algorithms are used when the information used to train is neither classified nor labeled. Unsupervised learning studies how systems can infer a function to describe a hidden structure from unlabeled data. Semi-supervised machine learning algorithms, systems that use this method are able to considerably improve learning accuracy. Usually, semi-supervised learning is chosen when the acquired labeled data requires skilled and relevant resources in order to train it / learn from it. Reinforcement machine learning algorithms is a learning method that interacts with its environment by producing actions and discovers errors or rewards. Trial and error search and delayed reward are the most relevant characteristics of reinforcement learning. This method allows machines and software agents to automatically determine the ideal behavior within a specific context in order to maximize its performance. Simple reward feedback is required for the agent to learn which action is best; this is known as the reinforcement signal.
 
-![Fig.1 Workflow of Machine Learning](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/wiki-images/workflowML.jpg)
+![Fig.1 Workflow of Machine Learning](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/wiki-images/workflow_ML.jpg)
 
 Machine learning is a part of artificial intelligence which is able to develop machines that can learn from their surroundings from people and from mistakes. Recommendation systems, Autopilot system for planes, translating one language to another using computers and maps are all examples of the systems which are developed by machine learning. 
 
@@ -60,7 +60,7 @@ An interesting study which selects the best charging station for electric vehicl
 **4.** **Proposed System and Challenges**
 ***
 
-!(https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/wiki-images/wiki-image1.jpg)
+![Fig. 2 Proposed Model](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/wiki-images/wiki-image1.jpg)
 
 
 **5.** **Conclusion**
