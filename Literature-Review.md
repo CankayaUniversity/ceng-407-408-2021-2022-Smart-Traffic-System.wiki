@@ -68,7 +68,7 @@ To make a smart traffic system, we are building a new system using artificial in
 
 **5.** **Conclusion**
 ***
-
+Simply put, it is possible to create a system capable of effectively solving one of our daily urban problems by combining the main developing IT fields. The model proposed here should perform better over time with help of the AI, because as the amount of data collected increases, it will be possible to make better predictions. Therefore, a large and reliable data set will contribute to efficient estimates. Moreover,if it is not enough to collect data, you must be able to validate, connect and access data dynamically to extract meaningful insights and implement it in real time, which will help forecast traffic trends and effectively regulate traffic. .Thus, the most useful and powerful technology nowadays, machine learning, AI and computer vision will help us to automate our traffic systems.
 **6.** **References**
 ***
 1. Emad Issa Abdul Kaream and Aman Jantan, “Intelligent Traffic Light Control Using Neural Network with Multi-Connect Architecture”, National Conference on Information Retrieval and Knowledge Management (CAMP08) in Kuala Lumpur,Malaysia, 2008.
