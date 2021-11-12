@@ -68,6 +68,61 @@ An interesting study which selects the best charging station for electric vehicl
 
 **6.** **References**
 ***
+1. Emad Issa Abdul Kaream and Aman Jantan, “Intelligent Traffic Light Control Using Neural Network with Multi-Connect Architecture”, National Conference on Information Retrieval and Knowledge Management (CAMP08) in Kuala Lumpur,Malaysia, 2008.
+2. Emad Issa Abdul Kaream, k. N. M., Hussein A. Moussa, “Gray Image Recognition Using Hopfield Neural Network With Multi- Bitplane and Multi-Connect Architecture”, Proceedings of the international Conference on Computer Graphics, Imaging and Visualisation (CGIV'06) IEEE, 2006.
+3. S. S. Chavan, R. S. Deshpande, and J. G. Rana, “Design of intelligent traffic light controller using embedded system,” in Proceedings of the 2009 Second International Conference on Emerging Trends in Engineering & Technology, pp. 1086–1091, Maharashtra, India, December 2009.
+4. K. Matsuzaki, M. Nitta, and K. Kato, “Development of an intelligent traffic light for reducing traffic accidents,” in Proceedings of the 2008 International Conference on Control, Automation and Systems, pp. 443–447, Hanoi, Vietnam, December 2008.
+5. K.-H. Chao, R.-H. Lee, and K.-L. Yen, “An intelligent traffic light control method based on extension theory for crossroads,” in Proceedings of the 2008 International Conference on Machine Learning and Cybernetics, pp. 1882–1887, Kunming, China, July 2008.
+6. V. Hirankitti and J. Krohkaew, “An agent approach for intelligent traffic-light control,” in Proceedings of the First Asia International Conference on Modelling & Simulation (AMS’07), pp. 496–501, Phyket, Thailand, March 2007.
+7. M.-D. Pop, “Traffic lights management using optimization tool,” Procedia-Social and Behavioral Sciences, vol. 238, pp. 323–330, 2018.
+8. H. Joo, S. H. Ahmed, and Y. Lim, “Traffic signal control for smart cities using reinforcement learning,” Computer Communications, vol. 154, no. 3, pp. 324–330, 2020.
+9. M. Radivojević, M. Tanasković, and Z. Stević, “The adaptive algorithm of a four way intersection regulated by traffic lights with four phases within a cycle,” Expert Systems With Applications, vol. 166, p. 2021, 2019.
+10. M. Drapalyuk, S. Dorokhin, and A. Artemov, “Estimation of efficiency of different traffic management methods in isolated area,” Transportation Research Procedia, vol. 50, pp. 106–112, 2020.
+11. A. Yousef, A. Shatnawi, and M. Latayfeh, “Intelligent traffic light scheduling technique using calendar-based history information,” Future Generation Computer Systems, vol. 91, pp. 124–135, 2019.
+12. Q. Wu, J. Wu, J. Shen, B. Yong, and Q. Zhou, “An edge based multi-agent auto communication method for traffic light control,” Sensors, vol. 20, no. 15, pp. 4291–4316, 2020.
+13. T. Wu, P. Zhou, K. Liu et al., “Multi-agent deep reinforcement learning for urban traffic light control in vehicular networks,” IEEE Transactions on Vehicular Technology, vol. 69, no. 8, pp. 8243–8256, 2020.
+14. K. L. Soon, J. M.-Y. Lim, and R. Parthiban, “Coordinated traffic light control in cooperative green vehicle routing for pheromone-based multi-agent systems,” Applied Soft Computing, vol. 81, Article ID 105486, 2019.
+15. N. Kumar and S. S. Rahman, “Deep reinforcement learning with vehicle heterogeneity based traffic light control for intelligent transportation system,” in Proceedings of the 2019 IEEE International Conference on Industrial Internet (ICII), pp. 28–33, Orlando, FL, USA, November 2019.
+16. P. M. Kumar, U. Devi Gandhi, G. Manogaran, R. Sundarasekar, N. Chilamkurti, and R. Varatharajan, “Ant colony optimization algorithm with internet of vehicles for intelligent traffic control system,” Computer Networks, vol. 144, pp. 154–162, 2018.
+17. K. Gao, Y. Yicheng Zhang, A. Sadollah, and R. Rong Su, “Improved artificial bee colony algorithm for solving urban traffic light scheduling problem,” in Proceedings of the 2017 IEEE Congress on Evolutionary Computation (CEC), pp. 395–402, San Sebastián, Spain, June 2017.
+18. K. M. Alam, M. Saini, and A. E. Saddik, “Toward social internet of vehicles: concept, architecture, and applications,” IEEE Access, vol. 3, pp. 343–357, 2015.
+19. M. S. Roopa, S. Ayesha Siddiq, R. Buyya, K. R. Venugopal, S. S. Iyengar, and L. M. Patnaik, “Dynamic management of traffic signals through social IoT,” Procedia Computer Science, vol. 171, pp. 1908–1916, 2019.
+20. T. S. Gomides, R. E. De Grande, A. M. D. Souza, F. S. H. Souza, L. A. Villas, and D. L. Guidoni, “An adaptive and distributed traffic management system using vehicular ad-hoc networks,” Computer Communications, vol. 159, pp. 317–330, 2020.
+21. A. Bazzi, A. Zanella, and B. M. Masini, “A distributed virtual traffic light algorithm exploiting short range V2V communications,” Ad Hoc Networks, vol. 49, pp. 42–57, 2016.
+22. Z. Cao, S. Jiang, J. Zhang, and H. Guo, “A unified framework for vehicle rerouting and traffic light control to reduce traffic congestion,” IEEE Transactions on Intelligent Transportation Systems, vol. 18, no. 7, pp. 1958–1973, 2017.
+23. V.-T. Ta and A. Dvir, “A secure road traffic congestion detection and notification concept based on V2I communications,” Vehicular Communications, vol. 25, Article ID 100283, 2020.
+24. V. Astarita, V. P. Giofrè, G. Guido, and A. Vitale, “A review of traffic signal control methods and experiments based on floating car data (FCD),” Procedia Computer Science, vol. 175, pp. 745–751, 2020.
+25. S. Brakatsoulas, D. Pfoser, and N. Tryfona, “Practical data management techniques for vehicle tracking data,” in Proceedings of the 21st International Conference on Data Engineering (ICDE’05), pp. 324-325, Tokyo, Japan, April 2005.
+26. H. Lamghari Elidrissi, A. Nait-Sidi-Moh, and A. Tajer, “Knapsack problem-based control approach for traffic signal management at urban intersections: increasing smooth traffic flows and reducing environmental impact,” Ecological Complexity, vol. 44, Article ID 100878, 2020.
+27. S. Kamishetty, S. Vadlamannati, and P. Paruchuri, “Towards a better management of urban traffic pollution using a pareto max flow approach,” Transportation Research Part D: Transport and Environment, vol. 79, Article ID 102194, 2020.
+28. A. Villagra, E. Alba, and G. Luque, “A better understanding on traffic light scheduling: new cellular GAs and new in-depth analysis of solutions,” Journal of Computational Science, vol. 41, Article ID 101085, 2020.
+29. W. C. Tchuitcheu, C. Bobda, and M. J. H. Pantho, “Internet of smart-cameras for traffic lights optimization in smart cities,” Internet of Things, vol. 11, Article ID 100207, 2020.
+30. G. Padmavathi, D. Shanmugapriya, and M. Kalaivani, “A study on vehicle detection and tracking using wireless sensor networks,” Wireless Sensor Network, vol. 2, no. 2, pp. 173–185, 2010.
+31. B. Zhou, J. Cao, and H. Wu, “Adaptive traffic light control of multiple intersections in WSN-based ITS,” in Proceedings of the 2011 IEEE 73rd Vehicular Technology Conference (VTC Spring), Budapest, Hungary, May 2011.
+32. L. F. P. Oliveira, L. T. Manera, and P. D. G. Luz, “Smart traffic light controller system,” in Proceedings of the 2019 Sixth International Conference on Internet of Things: Systems, Management and Security (IOTSMS), pp. 155–160, Granada, Spain, October 2019.
+33. I. M. Albatish and S. S. Abu-Naser, “Modeling and controlling smart traffic light system using a rule based system,” in Proceedings of the 2019 International Conference on Promising Electronic Technologies (ICPET), pp. 55–60, Gaza, Palestinian Territories, October 2019.
+34. P. Barbecho Bautista, L. Lemus Cárdenas, L. Urquiza Aguiar, and M. Aguilar Igartua, “A traffic-aware electric vehicle charging management system for smart cities,” Vehicular Communications, vol. 20, Article ID 100188, 2019.
+35. S. Nesmachnow, R. Massobrio, E. Arreche et al., “Traffic lights synchronization for Bus Rapid Transit using a parallel evolutionary algorithm,” International Journal of Transportation Science and Technology, vol. 8, no. 1, pp. 53–67, 2019.
+36. X. Cabezas, S. García, and S. D. Salas, “A hybrid heuristic approach for traffic light synchronization based on the MAXBAND,” Soft Computing Letters, vol. 1, Article ID 100001, 2019.
+37. J. Li, Y. Zhang, and Y. Chen, “A self-adaptive traffic light control system based on speed of vehicles,” in Proceedings of the 2016 IEEE International Conference on Software Quality, Reliability and Security Companion (QRS-C), pp. 382–388, Vienna, Austria, August 2016.
+38. Lin Zhang, Junhao Huang, Xiyuan Li, Lu Xiong,“Vision-based Parking-slot Detection: A DCNN-based Approach and A Large-scale
+Benchmark Dataset”, 2017 IEEE Transactions on Image Processing, vol. 27, no 11, pp. 5350-5364, Nov. 2018
+39. Nilakorn Seenouvong, Ukrit Watchareeruetai, Chaiwat Nuthong, Khamphong Khongsomboon, “A computer vision based vehicle detection
+and counting system”, 2016 8th International Conference on Knowledge and Smart Technology (KST), IEEE, 2016.
+40. N.V. Chawla, K.W. Bowyer, L.O. Hall, and W.P. Kegelmeyer, “SMOTE: Synthetic minority over-sampling technique,” J. Artificial Intell.
+Research, vol. 16, no. 1, pp. 321–357, Jan. 2002.
+41. T. Kong, A. Yao, Y. Chen, and F. Sun, “Hypernet: Towards accurate region proposal generation and joint object detection,” in Proc. IEEE Int.
+Conf. Comput. Vis. Pattern Recognit., Jun. 2016, pp. 845–853.
+42. C. Harris and M. Stephens, “A combined corner and edge detector,” in Proc. 4th Alvey Vis. Conf., Sep. 1988, pp. 147–151.
+43. N. Dalal and B. Triggs, “Histogram of oriented gradients for human detection,” in Proc. IEEE Int. Conf. Comput. Vis. Pattern Recognit., Jun.
+2005, pp. 886–893.
+44. J. Redmon, S. Divvala, R. Girshick, and A. Farhadi, “You only look once: Unified, real-time object detection,” in Proc. IEEE Int. Conf.
+Comput. Vis. Pattern Recognit., Jun. 2016, pp. 779–788.
+45. W. Liu, D. Anguelov, D. Erhan, C. Szegedy, S. Reed, C. Yu, and A.C. Berg, “SSD: Single shot multibox detector,” in Proc. Euro. Conf.
+Comput. Vis., Oct. 2016, pp. 21–37.
+46. J. Redmon and A. Farhadi, “Yolo9000: Better, faster, stronger,” in Proc. IEEE Int. Conf. Comput. Vis. Pattern Recognit., Jul. 2017.
+
+
 
 
 
