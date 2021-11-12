@@ -18,8 +18,9 @@ synchronous data sharing with the same directional backwards-forward traffic sig
 This paper aims to propose an intelligent synchronised traffic signal monitoring system to improve traffic monitoring and enhance the way we are dealing with some other problems and situations related to transportation. It will be in the intelligent traffic system. Thus, an intelligent traffic monitoring system will be formed of two segments (or subsystems): a control system and a monitoring system will be able to integrate together to help the traffic system to take smart decisions efficiently. This research will be examining the additional component (monitoring system) by using synchronous data sharing between its control system. This system will be capable of identifying different types of vehicles, their speed, and determining the crowded traffic jam case, normal traffic jam case and empty traffic jam case. The input of this system will be a sequence of images of vehicles of the crossing to be monitored. Technically, the proposed method has two stages: the training stage and the recognition stage which uses one video camera to every crossing of the area. These cameras are fixed in a suitable position and use multi-connect architecture based multi-line reference techniques [2] to detect the level of the crowd in the lane.
 
     
-**2. Computer Vision and Machine Learning **
+*** 2. Computer Vision and Machine Learning**
 ***
+
 
 
 Computer Vision is the field of computing with technologies that allow computers to identify and process preferences like humans. From dying to being processed, unintended, planning to achieve goals and aiming for them. The image in question may be the result of video, videos from multiple cameras of the same type, acquired with a 3D scanner, or enhanced devices such as an ultrasound device.Computer Vision studies first started in the 1950s. Commercially, it was first used in an application that perceived the difference between printing and handwriting in the 1970s. The real development in the field of Computer Vision has taken place in recent years. Both the rapid increase in the processing power of computers and the widespread use of the internet have resulted in a significant increase in the visual data we have.
@@ -54,7 +55,7 @@ There are several research articles on the use of cameras to count the number of
 
 An interesting study which selects the best charging station for electric vehicles according to traffic conditions in order to minimize travel time is presented in [36]. A parallel algorithm for synchronizing intersections in large and dense areas which suggests improving Bus Rapid Transit based on average speed is proposed in [37] A similar study based on a hybrid heuristic approach is presented in [38]. Finally, in [39], the authors suggest the use of vehicle speed at the intersection as an optimization parameter for traffic light control.
 
-*** 4. Proposed System and Challenges**
+* ** 4. Proposed System and Challenges**
 ***
 
 * **5. Conclusion**
