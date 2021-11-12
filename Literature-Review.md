@@ -55,7 +55,7 @@ There are several research articles on the use of cameras to count the number of
 
 An interesting study which selects the best charging station for electric vehicles according to traffic conditions in order to minimize travel time is presented in [36]. A parallel algorithm for synchronizing intersections in large and dense areas which suggests improving Bus Rapid Transit based on average speed is proposed in [37] A similar study based on a hybrid heuristic approach is presented in [38]. Finally, in [39], the authors suggest the use of vehicle speed at the intersection as an optimization parameter for traffic light control.
 
-![Fig.2 RECENT ACADEMIC STUDIES IN VEHICLE DETECTION AND TRAFFIC LIGHT SYSTEM](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/wiki-images/wiki-image2.jpg)
+![Fig.2 RECENT ACADEMIC STUDIES IN VEHICLE DETECTION AND TRAFFIC LIGHT SYSTEM](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/wiki-image3.jpg)
 
 **4.** **Proposed System and Challenges**
 ***
