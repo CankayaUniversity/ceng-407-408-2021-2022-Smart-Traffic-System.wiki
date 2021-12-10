@@ -4,8 +4,6 @@
 The following subsections are an overview of the entire Software Requirements Specification (SRS) document.
 
 
-***
-
 ### 1.1 Purpose of the System
 
 ***
@@ -136,6 +134,7 @@ There are no external communications interface requirements.
 
 
 **Use Case :** 
+
 > Login as User
 
 > Logout
@@ -196,7 +195,7 @@ The Main Page diagram (Figure 2) explains the basic navbar options. When the use
 > 4.If the user clicks the User  button he/she can see options such as Profile and Logout.
 
 
-## **3.2.3.  Regions Page Use Case**
+### **3.2.3.  Regions Page Use Case**
 
 ***
 
@@ -238,7 +237,7 @@ The Region's Page diagram (Figure 3 ) explains the basic operations which are re
 
 > 7.If there are any occurring errors on the traffic lights, users will be able to access these errors by error log options.
 
-## **3.2.4.  Contact Page Use Case**
+### **3.2.4.  Contact Page Use Case**
 
 **Use Case :**  
 > Contact Information
@@ -261,7 +260,7 @@ The Contact Page diagram (Figure 4 ) explains the basic operations which are rel
 
 > 3.If the user clicks the Fast Mail button , he/she will be able to send a message to the founder by typing only the email address.
 
-## **3.2.5.  User Page Use Case**
+### **3.2.5.  User Page Use Case**
 
 ***
 
@@ -295,6 +294,7 @@ The Region's Page diagram (Figure 5 )  explains the basic operations which are r
 
 ### **3.3 Performance Requirements**
 
+
 ***
 
 
@@ -307,8 +307,9 @@ The Region's Page diagram (Figure 5 )  explains the basic operations which are r
 * Performance of the results and data application should be efficient and fast enough.
 
 
-## **3.4 Software System Attributes**
+### **3.4 Software System Attributes**
 
+***
 
 There are requirements that are not functional in nature. Specifically, these are the constraints the system must work within.
 
