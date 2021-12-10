@@ -1,4 +1,4 @@
-## **1. INTRODUCTION**
+# **1. INTRODUCTION**
 
 
 The following subsections are an overview of the entire Software Requirements Specification (SRS) document.
@@ -40,7 +40,7 @@ The remainder of this document will be used to specify the requirements of the s
 
 [1]"IEEE Recommended Practice for Software Requirements Specifications," in IEEE Std 830-1998 , vol., no., pp.1-40, 20 Oct. 1998, doi: 10.1109/IEEESTD.1998.88286.
 
-## **2. OVERALL DESCRIPTION**
+# **2. OVERALL DESCRIPTION**
 
 
 
@@ -77,11 +77,11 @@ They are enabled to fix problems and add new features/tools  in the system.They 
 * The camera which we are going to implement into the system must recognize cars, pedestrian well enough to perform algorithms much more correctly in order to smooth traffic flow.
 * The interface of the resulting system will be easy to use and accessible without a time or location constraint.
 
-## **3. REQUIREMENTS SPECIFICATION**
+# **3. REQUIREMENTS SPECIFICATION**
 
 
 
-### **3.1 External Interface Requirements**
+## **3.1 External Interface Requirements**
 
 ***
 
