@@ -1,16 +1,16 @@
-Welcome to the ceng-407-408-2021-2022-Smart-Traffic-System wiki!
-
-You can read all the documentation and follow the inital plans of our project.
+**Welcome to the ceng-407-408-2021-2022-Smart-Traffic-System wiki!**
 ***
+You can read all the documentation and follow the inital plans of our project.
 
 
-This Wiki page includes:
+
+## This Wiki page includes:
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Literature-Review)
 * [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Work-Plan)
 * [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Software-Requirement-Specification)
-***
 
-Team Members:
+
+## Team Members:
 
 Oğuzcan Baldemir
 c1811011@student.cankaya.edu.tr
@@ -26,7 +26,7 @@ c1811030@student.cankaya.edu.tr
 
 Öykü Yatıkkaya
 c1811063@student.cankaya.edu.tr
-
+***
 Advisor
 Dr. Instructor Serdar ARSLAN
 
