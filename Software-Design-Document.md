@@ -31,6 +31,10 @@ Pattern recognition can be used to identify the vehicle type, count number of ve
 
 Applying machines to do this job can be very effective and reliable. The proposed system analyses predicting future traffic and current traffic that help to make decisions on which time and where a signal release operation should be performed. The proposed system will be a synchronised intelligent traffic signal monitoring which will improve the way of traffic monitoring and enhance the way we are dealing with other problems and the situations related to transportation. The proposed model will be composed of two components: a monitoring system and a control system. Both components are able to integrate together and use data of the same directional backward signals simultaneously to make intelligent decisions efficiently. Fig X shows the proposed model architecture
 
+## **2.1.1 Class Diagram**
+
+
+
 
 
 
