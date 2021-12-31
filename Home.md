@@ -8,6 +8,7 @@ You can read all the documentation and follow the inital plans of our project.
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Literature-Review)
 * [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Work-Plan)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Software-Requirements-Specification)
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Software-Design-Document)
 
 
 ## Team Members:
