@@ -126,7 +126,7 @@ There are no external communications interface requirements.
 
 ## **3.2 Functional Requirements**
 
-
+![Functional Requiremnets](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/srs/Functional%20Requirements.png)
 
 ### **3.2.1. Profile Management Use Case**
 
