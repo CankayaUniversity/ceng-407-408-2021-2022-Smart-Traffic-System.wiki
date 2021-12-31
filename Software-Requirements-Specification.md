@@ -298,7 +298,7 @@ The Region's Page diagram (Figure 5 )  explains the basic operations which are r
 
 ## **3.2.6.  System Use Case**
 
-
+![System Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/srs/System%20Use%20Case.png)
 
 **3.2.6.1  Traffic Car Detection Use Case**
 
