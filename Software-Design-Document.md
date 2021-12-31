@@ -33,6 +33,183 @@ Applying machines to do this job can be very effective and reliable. The propose
 
 ## **2.1.1 Class Diagram**
 
+![Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/SDD.png)
+
+_Fig 2: Class Diagram of the system_
+
+Figure 2 displays information about connections between the systems within the simulation. 
+* SmartTrafficSystem class is the main system, which contains other systems. It is responsible for connections between other systems such as TrafficLight, Camera, Interface,CarDensityChecker. 
+* Camera class collects all information from the streets and feeds the system with information like, car density, marked vehicles -green,red- and also the current state of the light.
+* Vehicle class that is derived from the camera class represents information about vehicles which are used in traffic and has the information of the car density value of each vehicle type. 
+* TrafficLight class has information of traffic light’s ID, current state of the traffic light and timer on the light.
+* UI class represents the User Interface which the Actors of the system will encounter. 
+* The CarDensityChecker class does the calculation of data and compares the density of roads. After doing that, the class sets the timer on the light.
+* Report class uses information from the camera, it checks for red_marked vehicles. Red_marked means that if the vehicle is red_marked, the vehicle waited at the light more than 1 times. If red_marked vehicles get higher from the threshold. It reports an issue and makes suggestions to correct that situation.
+
+## **2.2 Architecture Design of System** 
+
+
+### **Light Check and Vehicle Detection**
+
+***
+![Activity Diagram 1](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/ActivityDiagram1.jpg)
+
+**Summary:** This system is used by System. System gets data from the traffic light and camera. After getting data from the system do a calculation to density ratio on the street and set the time of lights.
+
+**Actor:** System
+
+**Precondition:** System must be runned, camera must be setted.
+
+**Basic Sequence:** 
+
+***
+
+
+**1.**	System checks for red lights.
+
+**2.**	System reads data from the video.
+
+**3.**	If a vehicle exists, mark it green or red.
+
+**4.**	Calculate density based on marks.
+
+
+**Exception:**	
+
+***
+
+
+* Cameras can’t see well 
+
+* Database connection can be failed
+
+* Bad learning on train
+
+
+**Post Conditions:**	System gets density.
+
+**Priority:**	High
+
+### **Setting Light Time:**
+
+***
+![Activity Diagram 2](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/ActivityDiagram2.jpg)
+
+**Summary:**	This system is used by System.  System gets density data from the check system. Compares densities based on roads and sets the traffic light times.
+
+**Actor:**		System
+
+Preconditions:	System must be runned, data flow needs to be clear.
+
+**Basic Sequence:**
+
+***
+
+	
+1.	System gets density from the check system.
+
+2.	System compares density of roads
+
+3.	Set traffic light time based on density ratio.
+
+**Exception:**	Database connection can be failed.
+
+**Post Condition:**	None.
+
+**Priority:**	High.
+
+### **Red Mark Count**
+
+***
+![Activity Diagram 3](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/ActivityDiagram3.jpg)
+
+**Summary:**	This system is used by System.  System gets red marked vehicle data from the check system. Compares densities based on roads and sets the traffic light times.
+
+**Actor:**		System
+
+**Preconditions:**	System must be runned, data flow needs to be clear.
+
+**Basic Sequence:**
+
+***
+
+1.	System gets red marked vehicle data from the check system.
+
+2.	System change counter based by if condition
+
+
+	
+**Exception:**	Database connection can be failed.
+
+**Post Condition:**	Feedback System
+
+**Priority:**	High.
+
+### **Feedback System**
+
+***
+
+![Activity Diagram 4](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/ActiviyDiagram4.jpg)
+
+**Summary:**	This system is used by System.  System gets counter data from the Red Mark Count System. Check counter value.
+
+**Actor:**		System
+
+**Preconditions:**	System must be runned, data flow needs to be clear.
+
+**Basic Sequence:**
+
+***
+
+1.	System gets counter data from the  Red Mark Count System.
+
+2.	System gives feedback about to make upgrade this street
+
+**Exception:**	Database connection can be failed.
+
+**Post Condition:**	None.
+
+**Priority:**	High.
+
+# **3. Vehicle Recognition**
+
+* **Steps of Troubleshooting**
+
+ 	Machine Learning steps that will be done consist of three stages: pre-processing, training process and the process of identification. Broadly speaking, the system will be designed as follows:
+
+![Diagram of Car Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure7.jpg)
+
+The first stage reading camera inputs the vehicle images into the system. After the image is inputted, the system will read and perform a pre-processing process. After the preprocessing was successfully executed then entered the training stage, which is the system learning phase in order to recognize an object (in this case car type). After that the next process will be done by a recognized process, namely the process of introduction of a system that has previously been trained. After all the process is successful the result will show the introduction of the type of car.
+
+## **3.1 Datasets**
+ Datasets which are used for machine learning research in supervised learning set labels to the data. The vehicle detection system has a decent amount of datasets for more accurate results and decreasing the percentage of the error that might occur during the machine learning process. The dataset is divided into a training set and a testing set. The ratio between the training and the testing set might vary depending on the difficulty of the task.
+
+
+## **3.1.1 Training dataset** 
+
+The training dataset represents the set of training samples. It is a collection of positive and negative data. Usually they are grouped by the same number of components or features. .The training dataset is an essential part of the future feature extraction needed for vehicle detection.
+
+![Training Testing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Training.jpg)
+
+## **3.1.2 Testing dataset**
+
+ The testing dataset is defined as a data which provides the unprejudiced evaluation of the final model which is fit to the training dataset. It is the gold standard which is applied in practice after the model is trained completely. 
+
+
+## **3.2 Training and classification**
+
+ Classifier training is the most vital step of detecting the car, based on the feature set, for the computer to learn to recognize whether the vehicle is in an image or not. It is called classifying them as class labels, for example vehicle and non-vehicle. (OpenCV library) There are two main steps to achieve the desired goal: training and classification itself. Training is the process of taking the known content, which belongs to specified classes,which results in creating a classifier on this content. Classification is the next step which includes taking the training set and applying it to the unknown content. The output results depend on the quality of the training process, which is iterative while the classification is a one-time process to run on unknown content.Support Vector Machine (SVM) is one of the most popular supervised binary classification algorithms to perform classification whether it is a vehicle or not after being trained with a prepared dataset. Figure 6 shows the main idea lying behind the SVM. There are two class exits (e.g. vehicles and non-vehicles) represented by two different types of dots. During the training the algorithm is provided with a vast number of examples from two classes. The algorithm’s task is to separate those classes. Figure 6 clearly shows the line between the two classes, which is called optimal hyperplane. The support vector machine will find the suitable plane that separates a maximum of two classes.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
