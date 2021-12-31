@@ -70,6 +70,11 @@ Users can login, check traffic lights by video broadcasts, see if everything is 
 
 They are enabled to fix problems and add new features/tools  in the system.They get feedback from users who check if the system has any flaws.
 
+* **System**
+
+System will do image processing, vehicle detection and light signal changing using different use cases  automatically and continuously
+
+
 ### **2.3     General Constraints and Assumptions**
 
 ***
@@ -290,6 +295,52 @@ The Region's Page diagram (Figure 5 )  explains the basic operations which are r
 
 > If the user clicks the connection log option, he/she will be able to see the last connection from where and which IP.
 
+
+## **3.2.6.  System Use Case**
+
+
+
+**3.2.6.1  Traffic Car Detection Use Case**
+
+
+* **Brief Description:**
+
+	The system uses image processing to detect cars that are waiting at a red light, label them depending on their size, mark them green or red and send the information to the system with the information of the traffic lights number.
+
+* **Initial Step by Step Description:**
+
+The system detects cars at a red light within a 30-meter range.
+Detected cars get labeled with their size and get marked green.
+Sends labeled and green marked car information back to the system.
+Detects the cars that couldn't pass at the green light and marks them red when the lights turn red.
+Sends labeled and red-marked car information back to the system.
+Goes back to step 1 until every car on the road is marked and labeled.
+
+* **3.2.6.2  Dataset and Calculation Use Case**
+
+
+**Brief Description: **
+	Collects and keeps the data of the cars waiting on each road from the system. Changes marks and labels to numerical expressions for each car and calculates traffic density for every road. Depending on the traffic density of the roads, the greater value of density will be saved as a float number and gets passed to the system with the traffic light number.
+
+
+
+
+
+**Initial Step by Step Description :**
+
+1.Gets datas from the system for each traffic light and saves them in datasets with attributes of mark colors and labels.
+2. Changes labels and marks to numerical values. calculates the traffic density for every road.
+3. Combines the traffic densities of opposite roads.
+4. Compares traffic density values and keeps the higher value as a float. When a road is on red light, the density of the road will be compared with this float value.
+5. Sends the traffic density values to the system
+
+
+
+
+3.2.6.3  Traffic light Signals Use Case
+
+Brief Description : 
+	Changes the duration of red and green lights for every road depending on the traffic density value it gets from the system.
 
 
 ## **3.3 Performance Requirements**
