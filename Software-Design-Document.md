@@ -32,7 +32,6 @@ Pattern recognition can be used to identify the vehicle type, count number of ve
 Applying machines to do this job can be very effective and reliable. The proposed system analyses predicting future traffic and current traffic that help to make decisions on which time and where a signal release operation should be performed. The proposed system will be a synchronised intelligent traffic signal monitoring which will improve the way of traffic monitoring and enhance the way we are dealing with other problems and the situations related to transportation. The proposed model will be composed of two components: a monitoring system and a control system. Both components are able to integrate together and use data of the same directional backward signals simultaneously to make intelligent decisions efficiently. Fig X shows the proposed model architecture
 
 ## **2.1.1 Class Diagram**
-
 ![Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/SDD.png)
 
 _Fig 2: Class Diagram of the system_
@@ -77,6 +76,8 @@ Figure 2 displays information about connections between the systems within the s
 **Exception:**	
 
 ***
+
+
 
 
 * Cameras can’t see well 
@@ -135,7 +136,7 @@ Preconditions:	System must be runned, data flow needs to be clear.
 
 1.	System gets red marked vehicle data from the check system.
 
-2.	System change counter based by if condition
+2.	System change counter based by if ****condition****
 
 
 	
@@ -198,7 +199,50 @@ The training dataset represents the set of training samples. It is a collection 
 
 ## **3.2 Training and classification**
 
- Classifier training is the most vital step of detecting the car, based on the feature set, for the computer to learn to recognize whether the vehicle is in an image or not. It is called classifying them as class labels, for example vehicle and non-vehicle. (OpenCV library) There are two main steps to achieve the desired goal: training and classification itself. Training is the process of taking the known content, which belongs to specified classes,which results in creating a classifier on this content. Classification is the next step which includes taking the training set and applying it to the unknown content. The output results depend on the quality of the training process, which is iterative while the classification is a one-time process to run on unknown content.Support Vector Machine (SVM) is one of the most popular supervised binary classification algorithms to perform classification whether it is a vehicle or not after being trained with a prepared dataset. Figure 6 shows the main idea lying behind the SVM. There are two class exits (e.g. vehicles and non-vehicles) represented by two different types of dots. During the training the algorithm is provided with a vast number of examples from two classes. The algorithm’s task is to separate those classes. Figure 6 clearly shows the line between the two classes, which is called optimal hyperplane. The support vector machine will find the suitable plane that separates a maximum of two classes.
+ Classifier training is the most vital step of detecting the car, based on the feature set, for the computer to learn to recognize whether the vehicle is in an image or not. It is called classifying them as class labels, for example vehicle and non-vehicle. (OpenCV library) There are two main steps to achieve the desired goal: training and classification itself. Training is the process of taking the known content, which belongs to specified classes, which results in creating a classifier on this content. Classification is the next step which includes taking the training set and applying it to the unknown content. The output results depend on the quality of the training process, which is iterative while the classification is a one-time process to run on unknown content.
+
+ Support Vector Machine (SVM) is one of the most popular supervised binary classification algorithms to perform classification whether it is a vehicle or not after being trained with a prepared dataset. Figure 6 shows the main idea lying behind the SVM. There are two class exits (e.g. vehicles and non-vehicles) represented by two different types of dots. During the training the algorithm is provided with a vast number of examples from two classes. The algorithm’s task is to separate those classes. Figure 6 clearly shows the line between the two classes, which is called optimal hyperplane. The support vector machine will find the suitable plane that separates a maximum of two classes.
+
+
+![SVM](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure8.jpg)
+
+## **3.3 OpenCV library**
+
+ OpenCv (Open Source Computer Vision Library) is a powerful open source software library. It consists of more than 2500 optimized computer vision and machine learning algorithms. The main purpose of using those algorithms is face detection and recognition, object identification, human actions classifications in videos, and camera movements tracking. The library is developed in C and C++ to enhance the computation efficiency, supported by main operating systems.
+ Vehicle detection system is created based on the OpenCv library. The main purpose of using it is transforming the received frames, by analyzing them and making a representation of them. Class cvSVM::CVM was used to achieve the classification of two classes: vehicle and non-vehicles.
+
+
+
+
+## **4.GUI Design** 
+
+
+
+
+	GUI design is responsible for interaction between the actors and the system. In this GUI design , there are also some sub-systems which are Main Page , Contact, Region , User Page . Main Page is a start page that the user sees as soon as the page is opened. He/She can see all the menus and information about the site , login,logout or register to the system. Region Page is the page that everyone can select the region, city , district and street . As the user clicks that Region Button , there is a search box in every section of the menu . The user can search the region,city,distinct,street etc.  By doing this , there will be a live broadcast playing in the middle of the page and the user will be able to see the traffic situation on that specific street . Contact Page , is the page where there will be a contact form for users to type whatever they want like requests,complaints,collaborations etc.In the User Page section , the user can edit his/her page , change settings, photo or general information .
+
+### **Main Page**
+
+![Main Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure9.jpg)
+
+### **After Log In**
+
+![After Log In](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure10.jpg)
+
+### **Regions Dropdown Menu** 
+
+![Regions Dropdown Menu](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure11.jpg)
+
+### **Contact Page**
+
+![Contact Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure12.jpg)
+
+### **User Page** 
+![User Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure13.jpg)
+
+
+
+
 
 
 
