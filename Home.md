@@ -35,4 +35,6 @@ Dr. Instructor Serdar ARSLAN
 ***
 
 [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/Project%20Report.pdf)
+
+
 **Project Website:** https://kadirgokalp1.wixsite.com/smartraffic
