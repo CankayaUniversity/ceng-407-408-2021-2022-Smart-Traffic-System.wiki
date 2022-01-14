@@ -43,6 +43,8 @@ Pattern recognition can be used to identify vehicle types, count the number of v
 
 Using machines to complete this task can be very efficient and dependable. The suggested system analyzes forecasting future and present traffic to assist in determining when and where a signal release operation should be carried out. The suggested system will be a synchronized intelligent traffic signal monitoring system that will improve traffic monitoring and the way we deal with various transportation-related challenges and circumstances. A monitoring system and a control system will be the two components of the suggested model. Both components can communicate with one another and use data from the same directed backward signals at the same time to make intelligent decisions. The proposed model architecture is shown in Figure 1.
 
+![Simulation Design Figure](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/simulation%20design.png)
+
 
 ## **2.1.1 Class Diagram**
 ![Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/SDD.png)
