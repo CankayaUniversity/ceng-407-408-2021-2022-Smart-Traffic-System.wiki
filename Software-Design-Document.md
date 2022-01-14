@@ -2,16 +2,26 @@
 
 ## **1.1 Purpose**
 
-One of the major problems encountered in large cities is that of traffic congestion. High traffic density was caused by the influx of vehicles as a result of breakdown in other transport sectors and is most prevalent in the ‘+’ road junctions.Several measures had been deployed to address the problem of road traffic congestion in large cities.namely among these are: the construction of flyovers and bypass roads, creating ring roads, posting of traffic wardens to trouble spots and construction of conventional traffic light based on counters. These measures however, had failed to meet the target of freeing major ‘+’ intersections resulting in loss of human lives and waste of valuable man hours during the working days. The main purpose of this Smart Traffic Systems Project Document  is to provide convenience to drivers by minimizing the duration and end of traffic lights.
+Traffic congestion is one of the most serious issues that large cities face. The surge of vehicles as a result of breakdowns in other transportation sectors has resulted in high traffic density, which is especially noticeable around '+' road junctions. Several strategies have been implemented to alleviate traffic congestion in major cities. The construction of flyovers and bypass highways, the creation of ring roads, the assignment of traffic wardens to trouble zones, and the erection of traditional traffic lights based on counters are just a few examples. However, these initiatives fell short of the goal of liberating key '+' crossings, resulting in the loss of human lives and the squandering of important man hours during working days. This Smart Traffic Systems Project Document's major goal is to minimize the traffic problem as much as possible.
  
 
 ## **1.2 Scope**
 
-This document describes the implementation details of the Smart Traffic Systems Program and also describes a solution to road traffic problems in large cities through the design and implementation of an intelligent system; based on AI and ML. By using Smart Traffic System Program users will be able to see the current flow of the traffic lights, check for errors and logs, watch the broadcast of the chosen streetlight and give feedback.
+This article provides the Smart Traffic Systems Program's implementation specifics as well as a solution to road traffic problems in large cities by designing and implementing an intelligent system based on AI and ML. Users of the Smart Traffic System Program will be able to view the current traffic flow, check for problems and logs, watch the broadcast of the selected streetlight, and provide feedback.
 
 ## **1.3 Glossary**
 
 ## **1.4 Overview of Document**
+
+Below is a list of the remaining chapters and their contents.
+
+Architectural Design is the second section, and it describes the project development phase. It also includes a system class diagram and an architecture design that describes actors, exceptions, basic sequences, priorities, pre-conditions, and post-conditions. The scenario generator's activity diagram is also included in this section.
+
+Use Case Realization is the third section. A block diagram of the system is illustrated and explained in this section, which is designed according to use cases in the SRS paper.
+
+
+The fourth section is about the environment. We've presented example frames of the environment from the prototype and detailed the situation in this part.
+
 
 ## **1.5 Motivation**
 
