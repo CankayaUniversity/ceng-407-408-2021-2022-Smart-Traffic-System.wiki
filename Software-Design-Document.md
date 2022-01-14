@@ -11,6 +11,8 @@ This article provides the Smart Traffic Systems Program's implementation specifi
 
 ## **1.3 Glossary**
 
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/glossary.png)
+
 ## **1.4 Overview of Document**
 
 Below is a list of the remaining chapters and their contents.
