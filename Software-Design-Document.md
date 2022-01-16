@@ -189,42 +189,44 @@ Preconditions:	System must be runned, data flow needs to be clear.
 
 # **3. Vehicle Recognition**
 
-* **Steps of Troubleshooting**
+* **Troubleshooting Procedure**
 
- 	Machine Learning steps that will be done consist of three stages: pre-processing, training process and the process of identification. Broadly speaking, the system will be designed as follows:
+ 	The machine learning steps for car recognition will be broken down into three stages: pre-processing, training, and identification. In general, the system will be constructed as follows:
 
 ![Diagram of Car Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure7.jpg)
 
-The first stage reading camera inputs the vehicle images into the system. After the image is inputted, the system will read and perform a pre-processing process. After the preprocessing was successfully executed then entered the training stage, which is the system learning phase in order to recognize an object (in this case car type). After that the next process will be done by a recognized process, namely the process of introduction of a system that has previously been trained. After all the process is successful the result will show the introduction of the type of car.
+The vehicle images are entered into the database via the first stage reading camera. The system will read the image and undertake a pre-processing step after it has been entered. Following the successful completion of preprocessing, the system began the training step, which is the phase during which the system learns to recognize an item (in this case car type). Following then, a well procedure, namely the introduction of a previously taught system, will be used to carry out the next step. The result will display the introduction of the type of car after the entire process has been completed successfully.
 
 ## **3.1 Datasets**
- Datasets which are used for machine learning research in supervised learning set labels to the data. The vehicle detection system has a decent amount of datasets for more accurate results and decreasing the percentage of the error that might occur during the machine learning process. The dataset is divided into a training set and a testing set. The ratio between the training and the testing set might vary depending on the difficulty of the task.
+ In supervised learning, datasets used for machine learning research assign labels to the data. The vehicle detection system contains a large number of datasets, which allows for more accurate findings and a lower proportion of error throughout the machine learning process. A training set and a testing set are created from the dataset. Depending on the task's difficulty, the ratio between the training and testing sets may change.
+
 
 
 ## **3.1.1 Training dataset** 
 
-The training dataset represents the set of training samples. It is a collection of positive and negative data. Usually they are grouped by the same number of components or features. .The training dataset is an essential part of the future feature extraction needed for vehicle detection.
+The set of training samples is represented by the training dataset. It is a compilation of both positive and negative information. They are usually grouped together by the same number of components or features. The training dataset is an important component of future feature extraction for vehicle detection.
 
 ![Training Testing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Training.jpg)
 
 ## **3.1.2 Testing dataset**
 
- The testing dataset is defined as a data which provides the unprejudiced evaluation of the final model which is fit to the training dataset. It is the gold standard which is applied in practice after the model is trained completely. 
+  The testing dataset is described as data that allows for an objective assessment of the final model after it has been fitted to the training dataset. It is the gold standard that is used in practice after the model has been fully trained.  
 
 
 ## **3.2 Training and classification**
 
- Classifier training is the most vital step of detecting the car, based on the feature set, for the computer to learn to recognize whether the vehicle is in an image or not. It is called classifying them as class labels, for example vehicle and non-vehicle. (OpenCV library) There are two main steps to achieve the desired goal: training and classification itself. Training is the process of taking the known content, which belongs to specified classes, which results in creating a classifier on this content. Classification is the next step which includes taking the training set and applying it to the unknown content. The output results depend on the quality of the training process, which is iterative while the classification is a one-time process to run on unknown content.
+ In detection of the car classifier training is essential and can be done by its set of features, so that the computer can distinguish if the car is an image or not. This is classified by class labels such as vehicle and non-vehicle (OpenCV library). Training and classification are the substantial steps to reach the wanted goal.  Process of step named training starts with getting a specified class's known content hence producing a classifier concerning this content. The quality of the process of training influences the output results iteratively while this classification of running on unknown content is a on-time process.
 
- Support Vector Machine (SVM) is one of the most popular supervised binary classification algorithms to perform classification whether it is a vehicle or not after being trained with a prepared dataset. Figure 6 shows the main idea lying behind the SVM. There are two class exits (e.g. vehicles and non-vehicles) represented by two different types of dots. During the training the algorithm is provided with a vast number of examples from two classes. The algorithm’s task is to separate those classes. Figure 6 clearly shows the line between the two classes, which is called optimal hyperplane. The support vector machine will find the suitable plane that separates a maximum of two classes.
+ After being trained with a prepared dataset, Support Vector Machine (SVM) is one of the most popular supervised binary classification algorithms for deciding whether or not a vehicle exists. Figure 6 depicts the central concept underlying the SVM. There are two types of exits (for example, vehicles and non-vehicles), each represented by a different type of dot. During training, the algorithm is given a large number of examples from two classes. The task of the algorithm is to separate those classes. Figure 6 clearly shows the optimal hyperplane, which is the line that connects the two classes. The support vector machine will select the best plane that separates no more than two classes.
 
 
 ![SVM](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/sdd/Figure8.jpg)
 
 ## **3.3 OpenCV library**
 
- OpenCv (Open Source Computer Vision Library) is a powerful open source software library. It consists of more than 2500 optimized computer vision and machine learning algorithms. The main purpose of using those algorithms is face detection and recognition, object identification, human actions classifications in videos, and camera movements tracking. The library is developed in C and C++ to enhance the computation efficiency, supported by main operating systems.
- Vehicle detection system is created based on the OpenCv library. The main purpose of using it is transforming the received frames, by analyzing them and making a representation of them. Class cvSVM::CVM was used to achieve the classification of two classes: vehicle and non-vehicles.
+ OpenCv (Open Source Computer Vision Library) is a solid open - source software library. It contains around 2500 computer vision and machine learning algorithms that have been optimized. Face detection and recognition, object identification, human activity classifications in movies, and camera movement tracking are some of the applications of these techniques. The library is written in C and C++ to improve calculation efficiency and is compatible with most operating systems.
+
+The OpenCv library is used to build the vehicle detection system. Its major aim is to modify received frames by analyzing them and creating a representation of them. cvSVM::CVM was used to classify two types of objects: vehicles and non-vehicles.
 
 
 
