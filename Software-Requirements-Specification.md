@@ -53,7 +53,7 @@ they are not compatible for this project.
 
 ***
 
-This system is meant to simulate a managed system to reduce the likelihood of collisions while remaining as efficient as possible using AI. It contains rules that must be followed for both the traffic controller and the cars. The system will be used by cars/drivers and can be managed by system users. 
+This system is meant to simulate a managed system to reduce the likelihood of traffic while remaining as efficient as possible using ML. It calculates traffic densities using image processing, compares the densities of each road, and decides on the time the lights will be green and red. Using AI, the system will send feedback to the users if a road has traffic for a long time. The system will be used by cars/drivers and can be managed by system users. 
 
 ### **2.2. User Characteristics**
 
@@ -66,7 +66,7 @@ There are two user classes for the Traffic Controller system.
 
 Users can login, check traffic lights by video broadcasts, see if everything is going properly,  and contact the founders to help improve the system.
 
-* **Founder**
+* **Devteam**
 
 They are enabled to fix problems and add new features/tools  in the system.They get feedback from users who check if the system has any flaws.
 
@@ -96,10 +96,11 @@ System will do image processing, vehicle detection and light signal changing usi
 ***
 
 
-* The user interface will work on Windows.
-* The user shall login to the system by using his/her password or logout from the system.
+* The user interface will be compatible with Windows.
+* The user shall log in to the system by using his/her password or log out from the system.
 * The user can interact with the objects in the main menu.
-* The admin will be able to check out the logs anytime for identification of errors or logs in the system. 
+* The administrator will be able to inspect the logs at any time to identify errors or logs in the system. 
+
 
 
 ### **3.1.2. Hardware interfaces**
@@ -109,11 +110,11 @@ System will do image processing, vehicle detection and light signal changing usi
 
 * **Server Side**
 
-The PC will have at least 32bit architecture. The PC will have a hard disk with enough capacity to hold all data. And also, since image processing is resource-hungry, devices should have modern RAM and CPU.
+The server will have at least 32bit architecture. The server will have a hard disk with enough capacity to hold all data. And also, since image processing is resource-hungry, devices should have modern RAM and CPU.
 
 * **Client Side**
 
-Any PC, which can support Windows environment and access to the ethernet/wifi, is acceptable. 
+Any server, which can support the Windows environment and access to the ethernet/wifi, is acceptable.  
 
 
 ### **3.1.3. Software interfaces**
@@ -121,7 +122,7 @@ Any PC, which can support Windows environment and access to the ethernet/wifi, i
 ***
 
 	
-An external firewall can be attached to the application in order to prevent unauthorized access to the system. Also, a user authentication- Login system should be there to identify the System administrator.
+To prevent unauthorized access to the system, an external firewall can be connected to the application. There should also be a user authentication-login system in place to identify the System administrator.
 
 ### **3.1.4. Communications interfaces**
 
@@ -150,16 +151,16 @@ There are no external communications interface requirements.
 
 **Brief Description**
 
-In Profile Management diagram (Figure 1) explains the basic operations which are related to logining the system as a user. The user is able to use the following function : Logout. Thus , the user can also use the Login function . 
+The Profile Management diagram explains the basic operations associated with logging into the system as a user. The user is able to use the following function : Logout. Thus , the user can also use the Login function. 
 
 
 **Initial Step by Step Description :**
 
-> 1.The user shall login to the system by using his/her password.
+> 1.The user must log in to the system using his or her password.
 
-> > 1.1. If the password is invalid for the username, the user should re-login.
+> > 1.1. If the username's password is invalid, the user should re-login.
 
-> 2.The user can logout from the system
+> 2. The user has the option to log out of the system.
 
 
 
@@ -348,20 +349,20 @@ Brief Description :
 
 
 
-* The performance of the functions and every module must be good.
+* The performance of the functions and each module must be satisfactory.
 
-* The overall performance of the software will enable the users to work efficiently.  
+* The software's overall performance will allow users to work more efficiently. 
 
-* System should give better resource sharing results. 
+* The system should produce better resource sharing outcomes. 
 
-* Performance of the results and data application should be efficient and fast enough.
+* The performance of the results and data application must be efficient and quick.
 
 
 ## **3.4 Software System Attributes**
 
 ***
 
-There are requirements that are not functional in nature. Specifically, these are the constraints the system must work within.
+There are some requirements which aren't strictly functional. These are the constraints that the system must work within.
 
 ### **3.4.1. Portability**
 
@@ -384,7 +385,7 @@ The System’s app should work on Windows.
 ***
 
 		
-The system’s app interface has to be user-friendly and easy to use.
+The app interface of the system must be user-friendly and simple to use.
 
 ### **3.4.4. Adaptability**
 
@@ -405,11 +406,11 @@ Since this system uses Machine Learning and AI concepts, the more time passes th
 ***
 
 
-The system shall maintain data integrity by keeping backups of all updates to the database for every record transaction.
+The system must maintain data integrity by making backups of all database updates for each record transaction.
 
 ## **3.5 Safety Requirement**
 
-Since this system affects the daily traffic population, the system should be secure enough and shouldn’t allow intruders to make changes or install bugs in it. Only System administrators should be authorized to access, modify, halt and carry out any other functions.
+Because this system affects the daily traffic population, it must be secure and not allow intruders to make changes or install bugs in it. Only system administrators should be able to access, modify, halt, and perform any other functions.
 
 
 
