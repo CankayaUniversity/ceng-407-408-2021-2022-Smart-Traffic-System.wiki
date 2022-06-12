@@ -15,7 +15,7 @@ You can read all the documentation and follow the inital plans of our project.
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/wiki/Project-Poster)
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Smart-Traffic-System/blob/main/Project-Report.pdf)
 * [Project Website](https://kadirgokalp1.wixsite.com/smartraffic)
-* [Youtube Demo Video}(https://youtu.be/NCSmUHQEAXA)
+* [Youtube Demo Video](https://youtu.be/NCSmUHQEAXA)
 
 ## Team Members:
 
